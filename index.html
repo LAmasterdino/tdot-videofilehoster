@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Eine schlichte Webseite mit Texten und Videoinhalten.">
+
+    <title>Meine Webseite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Meine Webseite</h1>
+            <p>Eine kurze Beschreibung oder ein Untertitel.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="text-block">
+            <h2>Willkommen</h2>
+
+            <p>
+                Hier kannst du deinen eigenen Text einfügen.
+                Dieser Bereich eignet sich für eine Einleitung,
+                Informationen oder eine kurze Vorstellung.
+            </p>
+        </section>
+
+        <section class="text-block">
+            <h2>Über dieses Projekt</h2>
+
+            <p>
+                Hier kannst du weitere Informationen ergänzen.
+                Die Webseite ist bewusst schlicht gehalten und
+                konzentriert sich auf gut lesbare Textblöcke.
+            </p>
+
+            <p>
+                Weitere Absätze können beliebig ergänzt werden.
+            </p>
+        </section>
+
+        <section class="video-section">
+            <h2>Video</h2>
+
+            <p>
+                Hier kannst du dir das Video direkt auf der Webseite ansehen.
+            </p>
+
+            <div class="video-wrapper">
+
+                <video
+                    id="mainVideo"
+                    controls
+                    controlsList="nodownload noremoteplayback"
+                    disablePictureInPicture
+                    playsinline
+                    preload="metadata"
+                    oncontextmenu="return false;"
+                >
+                    <source src="assets/video.mp4" type="video/mp4">
+                    Dein Browser unterstützt dieses Videoformat nicht.
+                </video>
+
+                <button
+                    id="fullscreenButton"
+                    class="fullscreen-button"
+                    type="button"
+                    aria-label="Video im Vollbild anzeigen"
+                >
+                    ⛶ Vollbild
+                </button>
+
+            </div>
+        </section>
+
+        <section class="text-block">
+            <h2>Weitere Informationen</h2>
+
+            <p>
+                Dieser Bereich kann für zusätzliche Inhalte,
+                Hinweise oder weitere Textabschnitte verwendet werden.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Meine Webseite</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
